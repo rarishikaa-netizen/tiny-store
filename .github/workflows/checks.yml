@@ -1,4 +1,4 @@
-steps:
+
   - name: Get project files
     uses: actions/checkout@v6
 
